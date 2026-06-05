@@ -1,0 +1,434 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ingeniería Integral | Estudio de Factibilidad</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--verde:#4CCB7A;
+--turquesa:#31C5C8;
+--amarillo:#F5C242;
+--rojo:#E45B5B;
+--gris:#F7F8FA;
+--texto:#222;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--gris);
+color:var(--texto);
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 15px rgba(0,0,0,.05);
+z-index:1000;
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-area img{
+height:55px;
+}
+
+.logo-area h2{
+font-size:1.1rem;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:120px 8% 50px;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:4rem;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero-text span{
+color:var(--turquesa);
+}
+
+.hero-text p{
+font-size:1.1rem;
+color:#555;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+background:linear-gradient(90deg,var(--turquesa),var(--verde));
+color:white;
+padding:14px 28px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+}
+
+.hero-image{
+flex:1;
+min-width:300px;
+}
+
+.hero-image img{
+width:100%;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-size:2.3rem;
+}
+
+.section-title p{
+color:#666;
+margin-top:10px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.05);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card p{
+color:#666;
+line-height:1.7;
+}
+
+.fact{
+text-align:center;
+}
+
+.icon{
+font-size:2rem;
+margin-bottom:10px;
+}
+
+.market{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.market-box{
+background:white;
+padding:30px;
+border-radius:20px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:10px;
+}
+
+.stat{
+background:rgb(255, 255, 255);
+padding:10px;
+border-radius:5px;
+text-align:center;
+}
+
+.stat h3{
+font-size:2rem;
+margin-top:10px;
+}
+
+.timeline{
+max-width:900px;
+margin:auto;
+}
+
+.step{
+background:white;
+padding:20px;
+margin-bottom:15px;
+border-left:6px solid var(--turquesa);
+border-radius:12px;
+}
+
+.conclusion{
+background:white;
+padding:50px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.conclusion h2{
+margin-bottom:20px;
+}
+
+footer{
+background:rgb(255, 255, 255);
+color:rgb(0, 0, 0);
+padding:40px;
+text-align:center;
+}
+
+footer img{
+height:80px;
+margin-bottom:15px;
+}
+
+@media(max-width:768px){
+
+.hero-text h1{
+font-size:2.7rem;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo-area">
+<img src="WhatsApp Image 2026-06-04 at 12.21.24 PM.jpeg" alt="Ingeniería Integral" width="50" height="50">
+<h2>Ingeniería Integral</h2>
+</div>
+
+<ul>
+<li><a href="#proyecto">Proyecto</a></li>
+<li><a href="#factibilidad">Factibilidad</a></li>
+<li><a href="#mercado">Mercado</a></li>
+<li><a href="#finanzas">Finanzas</a></li>
+<li><a href="#conclusion">Conclusión</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Estudio de <span>Factibilidad</span><br>Edificio de Apartamentos</h1>
+
+<p>
+Análisis integral realizado por Ingeniería Integral para determinar
+la viabilidad técnica, legal, financiera y ambiental de un proyecto
+residencial moderno.
+</p>
+
+
+
+<a href=  "purt.html"class="btn">
+Ver Proyecto
+</a>
+
+</div>
+
+<div class="hero-image">
+<img src="WhatsApp Image 2026-06-04 at 3.41.52 PM.jpeg" alt="">
+</div>
+
+</section>
+
+<section id="proyecto">
+
+<div class="section-title">
+<h2>Resumen del Proyecto</h2>
+<p>Información esencial del edificio</p>
+</div>
+
+<div class="timeline">
+
+<div class="step"><h4> Descripcion del Proyecto</h4>Este es un proyecto de dos edificios de apartamentos tipo low-cost dirigido a la clase trabajadora profecional y técnica.
+Contará con ocho apartamentos cada edificio, los cuales tendrán tres habitaciones, dos baños, sala-comedor, cocina, área de lavado y parqueo privado. </div>
+<div class="step"><h4>Legal</h4>El terreno para el proyecto cuanta con títulos limpios y deslindados, listos para el procese de constitución de condominio.</div>
+<div class="step"><h4>Ambiental</h4>El impacto ambiental del proceso constructivo es totalmente controlado y dentro de los parámetro del ministerio de medio ambiente.</div>
+</div>
+</section>
+
+
+
+
+
+
+
+<section id="mercado">
+
+<div class="section-title">
+<h2>Análisis de Mercado</h2>
+<p>Situación actual de la demanda</p>
+</div>
+
+<div class="timeline">
+
+  <div class="step"><h4>Demanda Habitacional</h4>Existe una necesidad creciente de viviendas en esta zona, dirigidas a este grupo social. Los proyectos similares circundantes muestran altos niveles de ocupación y ventas. </div>
+<br>
+<a href=  "pdf.html"class="btn">ver analisis de mercado</a>
+
+
+</section>
+
+<section id="finanzas">
+
+<div class="section-title">
+<h2>Indicadores Financieros</h2>
+<p>Resultados económicos estimados</p>
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<p>Inversión</p>
+<h3>RD$67.5M</h3>
+</div>
+
+<div class="stat">
+<p>Gastos Indidectos</p>
+<h3>RD$4.8M</h3>
+</div>
+
+<div class="stat">
+<p>Ingresos</p>
+<h3>RD$96M</h3>
+</div>
+
+
+
+<div class="stat">
+<p>Beneficio Neto</p>
+<h3 style="color:var(--verde)">RD$23.7M</h3>
+</div>
+
+
+
+<div class="stat">
+<p>ROI</p>
+<h3>32.78%</h3>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+<h2>Cronograma</h2>
+<p>Etapas principales</p>
+</div>
+
+<div class="timeline">
+
+<div class="step">1. Estudios Preliminares - 2 meses</div>
+
+<div class="step">2. Permisos y Licencias - 3 meses</div>
+<div class="step">3. Construcción -  1 año</div>
+<div class="step">4.Publicodad y Venta - 6 meses</div>
+<div class="step">5. Entrega del Proyecto - 18 meses</div>
+
+</div>
+
+</section>
+
+<section id="conclusion">
+
+<div class="conclusion">
+
+<h2>Conclusión Final</h2>
+
+<p>
+El estudio muestra que el proyecto de apartamentos es viable desde el punto de vista técnico, legal, financiero y ambiental. <br> Los indicadores muestran un ROI con un porcentaje mucho más que aceptable para el desarrollo inmobiliario tomando en cuenta el tiempo de ejecución y tiempo en retorno de capital.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<img src="WhatsApp Image 2026-06-04 at 12.21.24 PM.jpeg" alt="logo">
+
+<h3>Ingeniería Integral</h3>
+
+<p>Eficiencia en la Construcción</p>
+
+</footer>
+
+</body>
+</html>
